@@ -200,6 +200,21 @@
       "caution": "只写入会话标题相关的 session/title 日志事件，不触碰会话 type、标准模式/Think/Bash、模型、Agent 执行逻辑或消息内容；标题入口依赖宿主 UI 挂载点。",
       "source_reviewed": "作者公开仓库的 README、README.zh.md、package.json、cordis.patch.yml、lib 源码及本机 web profile",
       "reviewed_on": "2026-08-18"
+    },
+    {
+      "id": "dsh-explore",
+      "name": "DSH Explore",
+      "category": "discovery",
+      "repository": "https://github.com/beacon-ai-labs/dsh-explore",
+      "package": "@beacon-ai-labs/dsh-explore",
+      "install": "dsh plugin --profile web add -w @beacon-ai-labs/dsh-explore",
+      "license": "DSH Explore Plugin License (custom, listing and unmodified use permitted)",
+      "verification": "source-reviewed",
+      "compatibility": "Node.js >=22. See engines.dsh in package.json for supported hosts, including 0.4.0-rc.1.",
+      "why": "Try a working interaction in the sidebar before describing a prototype. Supported works can seed an editable prompt with creator attribution.",
+      "caution": "Search and previews need network access. Basic usage statistics are enabled by default and can be switched off. Individual works have separate rights.",
+      "source_reviewed": "Upstream README, LICENSE, package.json, cordis.patch.yml and the published npm manifest",
+      "reviewed_on": "2026-12-29"
     }
   ]
 }
